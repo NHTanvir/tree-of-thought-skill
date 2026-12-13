@@ -1,0 +1,14 @@
+{
+	"id": "chatcmpl_fixture",
+	"object": "chat.completion",
+	"choices": [
+		{
+			"index": 0,
+			"message": {
+				"role": "assistant",
+				"content": "{\"ideas\":[{\"title\":\"Circuit breaker\",\"idea\":\"Stop calling a failing service for a cool-down window.\",\"why\":\"Protects the dependency.\"}]}"
+			}
+		}
+	],
+	"usage": { "prompt_tokens": 110, "completion_tokens": 40 }
+}

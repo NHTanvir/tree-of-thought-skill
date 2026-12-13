@@ -1,0 +1,7 @@
+{
+  "weights": { "feasibility": 1, "novelty": 0.5, "fit": 2, "risk": 1.5 },
+  "traps": [
+    { "pattern": "rewrite (it|everything) from scratch", "reason": "Full rewrites rarely finish on time and lose fixes buried in the old code." },
+    { "pattern": "\\bblockchain\\b", "reason": "Adds a distributed system where a database row would do." }
+  ]
+}
