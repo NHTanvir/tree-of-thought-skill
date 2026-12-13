@@ -1,0 +1,35 @@
+{
+  "name": "tree-of-thought-skill",
+  "version": "0.1.0",
+  "description": "Tree-of-thought agent skill and CLI that fans out isolated ideas, then scores and prunes them. Any LLM, no tool access.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NHTanvir/tree-of-thought-skill.git"
+  },
+  "keywords": ["tree-of-thought", "agent-skills", "claude-code", "llm", "brainstorming", "ideation", "ollama", "openai-compatible", "cli"],
+  "bin": {
+    "tot": "dist/cli.js",
+    "tree-of-thought-skill": "dist/cli.js"
+  },
+  "files": ["dist", "skills", "scoring.example.json", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "esbuild src/bin.ts --bundle --platform=node --format=esm --target=node22 --outfile=dist/cli.js --banner:js=\"#!/usr/bin/env node\"",
+    "test": "node --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "smoke": "node dist/cli.js \"design a retry strategy\" --dry-run",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  }
+}
